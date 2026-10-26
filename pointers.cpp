@@ -4,7 +4,8 @@ int main()
 {
     int a=3;
     int* b=&a;
-    cout <<"without star: " << *b << endl;
-    cout <<"with star: " << b << endl;
+    cout <<"value stored at address of a " << *b << endl;
+    cout <<"address of variable a: " << b << endl;
+    cout <<"address of pointer: " << &b << endl;
     return 0;
 }
